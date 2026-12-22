@@ -36,8 +36,8 @@ KEPT is an AI-powered cybersecurity system designed to detect suspicious network
 
 ## Project Team
 shameer iftikhar 233658
-malaika 2336
-saad hassan 2336
+malaika 233612
+saad hassan 233653
 
 ## Supervisor
 zubair akbar
