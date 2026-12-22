@@ -21,12 +21,6 @@ KEPT is an AI-powered cybersecurity system designed to detect suspicious network
 - MongoDB
 - PostgreSQL
 
-## Repository Structure
-- `Source-Code/` – Complete project source code.
-- `Project-Report/` – Final project report.
-- `Presentation/` – Project presentation slides.
-- `Project-Demo/` – Project demonstration video or demo link.
-
 ## Installation and Execution
 1. Clone this repository.
 2. Install the required Python dependencies.
@@ -41,10 +35,12 @@ KEPT is an AI-powered cybersecurity system designed to detect suspicious network
 - Project Demonstration Video
 
 ## Project Team
-Add your team members' names here.
+shameer iftikhar 233658
+malaika 2336
+saad hassan 2336
 
 ## Supervisor
-Add your project supervisor's name here.
+zubair akbar
 
 ## Disclaimer
 This project is developed for academic and educational purposes.
